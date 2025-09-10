@@ -1,0 +1,11 @@
+{
+    "name": "bitcoin_trader_2025",
+    "version": "1.0.0",
+    "main": "src/index.js",
+    "license": "MIT",
+    "description": "Trader bot with RSI and CoinGecko",
+    "author": "Fabiano César",
+    "repository": {
+        "url": "https://github.com/fcrfabiano/BITCOIN_TRADER_2025"
+    }
+}
